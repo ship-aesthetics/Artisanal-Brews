@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .bg-coffee-gradient {
+    background: linear-gradient(135deg, #2C1A14 0%, #4A2E24 100%);
+  }
+}
+
+body {
+  background-color: #F4EFEA;
+  color: #2C1A14;
+  scroll-behavior: smooth;
+}
+
+/* Aesthetic Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4EFEA; 
+}
+::-webkit-scrollbar-thumb {
+  background: #D4C5B9; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C07C54; 
+}
